@@ -9,6 +9,7 @@ import org.springframework.format.annotation.DateTimeFormat;
 import java.time.LocalDateTime;
 
 @Entity
+@Table(name = "url_mapping")
 @NoArgsConstructor
 @Getter
 @Setter
@@ -17,7 +18,7 @@ public class UrlMapping {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @Lob
+
     @Column(nullable = false , length = 2048)
     private String originalUrl;
 
